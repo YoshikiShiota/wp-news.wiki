@@ -10,3 +10,6 @@
 
 ## api取得のためにaxios読み込み
 `https://unpkg.com/axios/dist/axios.min.js`
+
+## css フレームワーク Buluma使用(CDN)
+https://bulma.io/
